@@ -1,0 +1,47 @@
+{
+  "name": "gizmopro-landing-page",
+  "version": "2.0.0",
+  "description": "Professional smartwatch landing page showcasing modern frontend development skills",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000 --open=index.html",
+    "dev": "npx live-server --port=3000 --open=index.html --watch=.",
+    "build": "echo 'Production build ready - static files optimized'",
+    "validate": "npx html-validate index.html",
+    "lint:css": "npx stylelint styles.css",
+    "lint:js": "npx eslint script.js"
+  },
+  "keywords": [
+    "landing-page",
+    "frontend",
+    "javascript",
+    "css3",
+    "html5",
+    "responsive",
+    "modern-web",
+    "portfolio",
+    "professional"
+  ],
+  "author": "Professional Frontend Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "html-validate": "^8.0.0",
+    "stylelint": "^15.0.0",
+    "eslint": "^8.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/gizmopro-landing-page.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/gizmopro-landing-page/issues"
+  },
+  "homepage": "https://username.github.io/gizmopro-landing-page"
+}

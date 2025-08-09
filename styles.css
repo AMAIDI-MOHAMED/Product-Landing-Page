@@ -1,0 +1,332 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  background: #161b22cc;
+  backdrop-filter: saturate(180%) blur(12px);
+  z-index: 10000;
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.4);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+#header-img {
+  height: 48px;
+}
+
+nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: #58a6ff;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1f6feb;
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(135deg, #1f2335, #12161f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+  flex-direction: column;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #58a6ff;
+  text-shadow: 0 0 12px #58a6ffaa;
+}
+
+.hero-section .accent {
+  color: #ff7a59;
+  text-shadow: 0 0 12px #ff7a59aa;
+}
+
+.hero-section p {
+  font-size: 1.3rem;
+  margin: 1rem 0 2rem;
+  max-width: 600px;
+  color: #c9d1d9dd;
+}
+
+form {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+input[type="email"] {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 40px;
+  width: 250px;
+  max-width: 90vw;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+input[type="email"]:focus {
+  box-shadow: 0 0 8px 2px #ff7a59;
+}
+
+button#submit {
+  background: #ff7a59;
+  border: none;
+  color: white;
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: 0 0 12px #ff7a59bb;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+button#submit:hover {
+  background: #e96945;
+  box-shadow: 0 0 18px #e96945cc;
+}
+
+.form-message {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #40c057; /* success green */
+}
+
+/* Sections */
+.section {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 2rem;
+  color: #58a6ff;
+  text-shadow: 0 0 8px #58a6ff88;
+}
+
+/* Features */
+.features-grid {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.feature {
+  background: #161b22;
+  padding: 2rem;
+  border-radius: 1rem;
+  width: 280px;
+  box-shadow: 0 0 20px #0ef;
+  transition: transform 0.3s ease;
+  color: #c9d1d9;
+}
+
+.feature:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 40px #ff7a59;
+}
+
+.feature h3 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  color: #ff7a59;
+}
+
+.feature p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  stroke: #0ef;
+  stroke-width: 3;
+  fill: none;
+}
+
+/* Video */
+.video-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 30px #58a6ff55;
+}
+
+/* Dark background for how-it-works */
+.dark-bg {
+  background: #12161f;
+  box-shadow: inset 0 0 30px #0ef2;
+}
+
+/* Pricing */
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.price-box {
+  background: #161b22;
+  border-radius: 1rem;
+  padding: 2rem;
+  width: 280px;
+  box-shadow: 0 0 25px #0ef;
+  color: #c9d1d9;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-box.highlight {
+  background: #ff7a59;
+  color: white;
+  box-shadow: 0 0 45px #ff7a59;
+}
+
+.price-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 40px #ff7a59;
+}
+
+.price-box.highlight:hover {
+  box-shadow: 0 0 60px #ffa07a;
+}
+
+.price-box h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin: 0.25rem 0 1rem;
+}
+
+.price-box p {
+  font-size: 1rem;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+.btn-select {
+  background: transparent;
+  border: 2px solid currentColor;
+  padding: 0.6rem 2rem;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.price-box:hover .btn-select {
+  background: currentColor;
+  color: #12161f;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background: #161b22;
+  color: #888;
+  font-size: 0.9rem;
+  user-select: none;
+}
+
+/* Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation-fill-mode: forwards;
+  animation-name: fadeInUp;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+  animation-delay: 0.3s;
+}
+
+.fade-in:nth-child(2) {
+  animation-delay: 0.6s;
+}
+
+.fade-in:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .features-grid,
+  .pricing-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  nav {
+    gap: 1.5rem;
+  }
+
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+}

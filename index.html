@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="GizmoPro Smart Watch - Professional landing page showcasing modern web development with responsive design, smooth animations, and advanced form validation." />
+  <meta name="keywords" content="smartwatch, technology, frontend development, responsive design, JavaScript, CSS3, HTML5" />
+  <meta name="author" content="Professional Frontend Developer" />
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="GizmoPro Smart Watch — Next-Level Wristwear" />
+  <meta property="og:description" content="Smart, stylish, and made for life. Discover the ultimate smartwatch experience with professional web development." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/161b22/58a6ff?text=GizmoPro+SmartWatch" />
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GizmoPro Smart Watch — Next-Level Wristwear" />
+  <meta name="twitter:description" content="Professional landing page showcasing modern web development techniques" />
+  
+  <title>GizmoPro Smart Watch — Next-Level Wristwear | Professional Frontend Development</title>
+  
+  <!-- Preconnect for better performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header id="header" class="sticky">
+    <div class="container flex">
+      <img id="header-img" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="GizmoPro Logo" />
+      <nav id="nav-bar">
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#how-it-works">How It Works</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero-section">
+    <div class="container hero-content">
+      <h1>Upgrade Your Wristwear<br /><span class="accent">with GizmoPro</span></h1>
+      <p>Smart, stylish, and made for life. Discover the ultimate smartwatch experience.</p>
+      <form id="form" action="#" novalidate>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="Enter your email"
+          required
+          autocomplete="off"
+        />
+        <button id="submit" type="submit">Get Started</button>
+      </form>
+      <p id="form-message" class="form-message"></p>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="container">
+      <h2>Features</h2>
+      <div class="features-grid">
+        <div class="feature fade-in">
+          <svg class="icon" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="30" stroke="#0ef" stroke-width="4" /><path d="M20 32l10 10 14-18" stroke="#0ef" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Fitness Tracking</h3>
+          <p>Steps, calories, heart rate, and sleep patterns monitored 24/7.</p>
+        </div>
+        <div class="feature fade-in">
+          <svg class="icon" viewBox="0 0 64 64" fill="none"><rect x="14" y="18" width="36" height="28" rx="6" stroke="#0ef" stroke-width="4"/><path d="M24 26h16" stroke="#0ef" stroke-width="4" stroke-linecap="round" /></svg>
+          <h3>Smart Notifications</h3>
+          <p>Instant alerts for calls, messages, emails, and apps.</p>
+        </div>
+        <div class="feature fade-in">
+          <svg class="icon" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="28" stroke="#0ef" stroke-width="4"/><path d="M32 16v16l12 6" stroke="#0ef" stroke-width="4" stroke-linecap="round"/></svg>
+          <h3>Long Battery Life</h3>
+          <p>Up to 10 days on a single charge with fast charging.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="section dark-bg">
+    <div class="container">
+      <h2>How It Works</h2>
+      <div class="video-wrapper fade-in">
+        <iframe
+          id="video"
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/8q4hxI8ESzY"
+          title="GizmoPro Smart Watch demo"
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2>Pricing Plans</h2>
+      <div class="pricing-grid">
+        <div class="price-box fade-in">
+          <h3>Basic</h3>
+          <p class="price">$99</p>
+          <p>Essential features with stylish design</p>
+          <button class="btn-select">Choose Plan</button>
+        </div>
+        <div class="price-box fade-in highlight">
+          <h3>Pro</h3>
+          <p class="price">$149</p>
+          <p>Advanced health tracking & smart notifications</p>
+          <button class="btn-select">Choose Plan</button>
+        </div>
+        <div class="price-box fade-in">
+          <h3>Ultra</h3>
+          <p class="price">$199</p>
+          <p>All features, premium build & extended battery life</p>
+          <button class="btn-select">Choose Plan</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GizmoPro. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
